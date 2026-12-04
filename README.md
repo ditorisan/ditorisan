@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-- 🔭 I’m currently working as Perps Trader
+- 🔭 I’m a landlord busy with vibe coding
 - 📫 you can [Visit my Social](https://www.x.com/helmtempur_/)
 - 😄 you can [Visit my Post here](https://www.x.com/helmtempur_/)
   
