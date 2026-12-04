@@ -15,7 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 - 🔭 I’m currently working as Perps Trader
-- 🌱 I’m currently learning Vibe COding
-- 📫 you can [Visit my LinkedIn](https://www.linkedin.com/)
-- 😄 you can [Visit my Post here](https://www.linkedin.com/)
+- 📫 you can [Visit my Social](https://www.x.com/helmtempur_/)
+- 😄 you can [Visit my Post here](https://www.x.com/helmtempur_/)
   
